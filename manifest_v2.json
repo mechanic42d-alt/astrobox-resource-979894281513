@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "把四颗糖果变成时间。青蓝泡泡和橙色波点排在上面，彩虹色与粉色软糖排在下面。分钟十位变成 0 时，数字里会露出一颗爱心。\n\n上排显示小时，下排显示分钟，四个位置各有一种糖果造型。顶部显示月和日，底部的电池图标和百分比随剩余电量变化。息屏保留时分与中间的爱心。",
+    "icon" : "media/icon.png",
+    "id" : "979894281513",
+    "name" : "彩虹糖字",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
